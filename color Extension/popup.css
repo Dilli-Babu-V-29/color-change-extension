@@ -1,0 +1,158 @@
+body {
+    width: 320px;
+    margin: 0;
+    padding: 16px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.container {
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    margin: 0 0 20px 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    text-align: center;
+}
+
+.color-picker-section {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #555;
+}
+
+#colorPicker {
+    width: 100%;
+    height: 40px;
+    border: 2px solid #e0e0e0;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+#colorPicker:hover {
+    border-color: #2196f3;
+}
+
+.color-preview {
+    margin-top: 12px;
+    text-align: center;
+    padding: 8px;
+    background-color: #f5f5f5;
+    border-radius: 4px;
+}
+
+#colorValue {
+    font-family: monospace;
+    font-weight: 600;
+    color: #333;
+}
+
+.preset-colors h3 {
+    margin: 0 0 12px 0;
+    font-size: 14px;
+    font-weight: 500;
+    color: #555;
+}
+
+.preset-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.preset-color {
+    width: 100%;
+    height: 40px;
+    border-radius: 4px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: all 0.2s;
+    position: relative;
+}
+
+.preset-color:hover {
+    border-color: #2196f3;
+    transform: scale(1.05);
+}
+
+.preset-color.selected {
+    border-color: #2196f3;
+    box-shadow: 0 0 0 2px rgba(33, 150, 243, 0.2);
+}
+
+.action-buttons {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.apply-btn, .reset-btn {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: 14px;
+}
+
+.apply-btn {
+    background-color: #2196f3;
+    color: white;
+}
+
+.apply-btn:hover {
+    background-color: #1976d2;
+}
+
+.apply-btn:active {
+    background-color: #1565c0;
+}
+
+.reset-btn {
+    background-color: #f5f5f5;
+    color: #666;
+    border: 1px solid #e0e0e0;
+}
+
+.reset-btn:hover {
+    background-color: #eeeeee;
+}
+
+.status-message {
+    text-align: center;
+    padding: 8px;
+    border-radius: 4px;
+    font-size: 13px;
+    min-height: 20px;
+    transition: all 0.3s;
+}
+
+.status-message.success {
+    background-color: #e8f5e8;
+    color: #2e7d32;
+}
+
+.status-message.error {
+    background-color: #ffebee;
+    color: #c62828;
+}
+
+.status-message.info {
+    background-color: #e3f2fd;
+    color: #1565c0;
+}
